@@ -1,0 +1,206 @@
+order_id,order_date,customer_name,city,product,category,quantity,unit_price,payment_mode,status
+1001,19-03-2026,Suresh,Chennai,Pen Pack,Stationery,1,120,UPI,Returned
+1002,07-07-2026,Meena,Hyderabad,Headphones,Electronics,,1500,Card,Delivered
+1003,11-08-2026,Suresh,Hyderabad,Headphones,Electronics,2,1500,UPI,Returned
+1004,31-01-2026,Meena,Hyderabad,Backpack,Accessories,2,1200,UPI,Pending
+1005,26-01-2026,Sneha,Hyderabad,Backpack,Accessories,5,1200,Card,Delivered
+1,15-03-2026,Arjun,Hyderabad,Backpack,Accessories,5,1200,Cash,Returned
+1007,22-02-2026,Meena,Bengaluru,Office Chair,Furniture,2,6500,Cash,Delivered
+1008,16-10-2026,Ravi,Bengaluru,Headphones,Electronics,2,1500,NetBanking,Returned
+1009,10-06-2026,Lakshmi,Bengaluru,Backpack,Accessories,4,1200,Cash,Delivered
+1010,03-04-2026,Sneha,Hyderabad,Desk,Furniture,5,8000,Cash,Returned
+1011,25-06-2026,Lakshmi,Vijayawada,Water Bottle,Accessories,5,350,UPI,Delivered
+1012,26-03-2026,Divya,Guntur,Backpack,Accessories,4,1200,NetBanking,Delivered
+1013,13-10-2026,Meena,,Headphones,Electronics,3,1500,Cash,Pending
+1014,24-10-2026,Lakshmi,Hyderabad,Water Bottle,Accessories,1,350,Cash,Cancelled
+1015,01-02-2026,Kiran,Chennai,Headphones,Electronics,5,1500,NetBanking,Delivered
+1016,27-06-2026,Ravi,Warangal,Backpack,Accessories,3,1200,Card,Pending
+1017,10-09-2026,Ravi,,Headphones,Electronics,3,1500,Card,Delivered
+1018,20-07-2026,Lakshmi,Hyderabad,Backpack,Accessories,2,1200,NetBanking,Delivered
+1019,12-03-2026,Suresh,Bengaluru,Notebook,Stationery,3,60,NetBanking,Delivered
+1020,29-04-2026,Anil,Hyderabad,Backpack,Accessories,2,1200,Card,Delivered
+,07-01-2026,Lakshmi,BENGALURU,Desk,Furniture,2,8000,Cash,Delivered
+1022,16-03-2026,Suresh,Bengaluru,Laptop,Electronics,3,45000,Cash,Delivered
+1023,22-08-2026,Arjun,Warangal,Laptop,Electronics,4,45000,NetBanking,Delivered
+1024,04-09-2026,Suresh,Hyderabad,Headphones,Electronics,2,1500,UPI,Delivered
+1025,25-03-2026,Priya,Vijayawada,Water Bottle,Accessories,5,350,UPI,Delivered
+1026,18-10-2026,Anil,Bengaluru,Laptop,Electronics,1,45000,Cash,Pending
+1027,06-02-2026,Sneha,Bengaluru,Laptop,Electronics,4,45000,Card,Delivered
+1028,05-11-2026,Divya,Warangal,Pen Pack,Stationery,1,120,UPI,Cancelled
+1029,03-09-2026,Lakshmi,Vijayawada,Water Bottle,Accessories,1,350,Card,Delivered
+1030,16-05-2026,Lakshmi,Chennai,Pen Pack,Stationery,2,120,UPI,Delivered
+1031,17-03-2026,Arjun,Hyderabad,Pen Pack,Stationery,5,120,Cash,Delivered
+1032,23-09-2026,Divya,Guntur,Notebook,Stationery,3,60,Card,Returned
+1033,22-11-2026,Sneha,Bengaluru,Pen Pack,Stationery,2,120,Card,Delivered
+1034,13-04-2026,Arjun,Warangal,Desk,Furniture,3,8000,UPI,Delivered
+1035,30-08-2026,Kiran,Guntur,Notebook,Stationery,5,60,Cash,Cancelled
+1036,06-07-2026,Priya,Guntur,Pen Pack,Stationery,1,120,Card,Cancelled
+1037,22-06-2026,Sneha,Warangal,Desk,Furniture,5,8000,UPI,Cancelled
+1038,26-11-2026,Priya,Chennai,Pen Pack,Stationery,1,120,NetBanking,Delivered
+1039,02-04-2026,Suresh,Chennai,Water Bottle,Accessories,3,350,UPI,Delivered
+1040,25-07-2026,Priya,Chennai,Water Bottle,Accessories,2,350,Card,Delivered
+1041,19-03-2026,Meena,Warangal,Laptop,Electronics,2,45000,NetBanking,Delivered
+1042,08-10-2026,Arjun,Guntur,Office Chair,Furniture,1,6500,UPI,Delivered
+1043,11-08-2026,Sneha,Guntur,Office Chair,Furniture,1,6500,Cash,Delivered
+1044,14-09-2026,Sneha,Bengaluru,Notebook,Stationery,3,60,Cash,Returned
+1045,09-03-2026,Ravi,,Backpack,Accessories,3,1200,NetBanking,Pending
+1046,14-09-2026,Anil,Bengaluru,Backpack,Accessories,2,1200,UPI,Cancelled
+1047,08-11-2026,Ravi,Guntur,Office Chair,Furniture,2,6500,Card,Cancelled
+1048,12-10-2026,Ravi,Vijayawada,Headphones,Electronics,5,1500,NetBanking,Delivered
+1049,08-05-2026,Sneha,Vijayawada,Laptop,Electronics,1,45000,UPI,Returned
+1050,15-10-2026,Ravi,Hyderabad,Water Bottle,Accessories,4,350,Cash,Pending
+1051,22-05-2026,Lakshmi,Bengaluru,Desk,Furniture,5,8000,NetBanking,Returned
+1052,25-09-2026,Kiran,Bengaluru,Desk,Furniture,2,8000,NetBanking,Delivered
+1053,04-03-2026,Suresh,Warangal,Backpack,Accessories,3,1200,UPI,Delivered
+1054,07-02-2026,Sneha,Chennai,Backpack,Accessories,3,1200,UPI,Delivered
+1055,15-03-2026,Kiran,Guntur,Pen Pack,Stationery,4,120,Card,Delivered
+1056,07-09-2026,Anil,Chennai,Backpack,Accessories,2,1200,Card,Delivered
+1057,23-06-2026,Suresh,Guntur,Backpack,Accessories,3,1200,Cash,Delivered
+1058,10-01-2026,Divya,Bengaluru,Pen Pack,Stationery,4,120,NetBanking,Delivered
+1059,19-06-2026,Arjun,Bengaluru,Backpack,Accessories,3,1200,UPI,Delivered
+1060,23-02-2026,Priya,Vijayawada,Desk,Furniture,3,8000,UPI,Delivered
+1061,08-03-2026,Suresh,Chennai,Notebook,Stationery,3,60,NetBanking,Delivered
+1062,17-06-2026,Priya,Vijayawada,Water Bottle,Accessories,1,350,Card,Delivered
+1063,18-05-2026,Ravi,Chennai,Headphones,Electronics,1,1500,Cash,Delivered
+1064,04-02-2026,Kiran,Hyderabad,Desk,Furniture,4,8000,UPI,Delivered
+1065,18-05-2026,Meena,Guntur,Backpack,Accessories,1,1200,Card,Delivered
+1066,15-05-2026,Ravi,Guntur,Office Chair,Furniture,2,6500,Cash,Delivered
+1067,29-05-2026,Lakshmi,Bengaluru,Desk,Furniture,2,8000,Cash,Delivered
+1068,09-05-2026,Ravi,Hyderabad,Laptop,Electronics,1,45000,Card,Returned
+1069,06-05-2026,Lakshmi,Hyderabad,Water Bottle,Accessories,4,350,NetBanking,Returned
+1070,17-09-2026,Kiran,Chennai,Backpack,Accessories,2,1200,Card,Delivered
+1071,22-11-2026,Anil,Warangal,Desk,Furniture,3,8000,UPI,Delivered
+1072,06-02-2026,Kiran,Warangal,Laptop,Electronics,2,45000,UPI,Delivered
+1073,17-09-2026,Kiran,Bengaluru,Backpack,Accessories,2,1200,Cash,Delivered
+1074,05-04-2026,Anil,Vijayawada,Water Bottle,Accessories,4,350,UPI,Delivered
+1075,18-06-2026,Arjun,Vijayawada,Pen Pack,Stationery,2,120,UPI,Delivered
+1076,02-07-2026,Anil,Hyderabad,Desk,Furniture,3,8000,NetBanking,Delivered
+1077,23-05-2026,Arjun,,Water Bottle,Accessories,2,350,Card,Returned
+1078,16-02-2026,Kiran,Hyderabad,Laptop,Electronics,2,45000,NetBanking,Pending
+1079,21-07-2026,Ravi,Vijayawada,Laptop,Electronics,3,45000,Card,Delivered
+1080,02-11-2026,Suresh,,Office Chair,Furniture,4,6500,Card,Delivered
+1081,23-01-2026,Arjun,Chennai,Office Chair,Furniture,4,6500,Card,Returned
+1082,27-10-2026,Sneha,Hyderabad,Laptop,Electronics,1,45000,UPI,Delivered
+1083,23-02-2026,Suresh,Warangal,Pen Pack,Stationery,5,120,UPI,Delivered
+1084,08-09-2026,Kiran,Hyderabad,Desk,Furniture,4,8000,UPI,Returned
+1085,27-09-2026,Priya,Chennai,Headphones,Electronics,4,1500,Cash,Delivered
+1086,01-05-2026,Sneha,Guntur,Notebook,Stationery,4,60,NetBanking,Delivered
+1087,03-09-2026,Kiran,Hyderabad,Headphones,Electronics,5,1500,Card,Delivered
+1088,19-06-2026,Kiran,Chennai,Office Chair,Furniture,3,6500,Card,Delivered
+1089,01-02-2026,Lakshmi,Vijayawada,Water Bottle,Accessories,1,350,Card,Cancelled
+1090,22-09-2026,Kiran,Warangal,Notebook,Stationery,4,60,NetBanking,Delivered
+1091,09-06-2026,Priya,Warangal,Desk,Furniture,1,8000,Cash,Cancelled
+1092,17-09-2026,Lakshmi,Vijayawada,Headphones,Electronics,4,1500,Card,Delivered
+1093,25-10-2026,Priya,Guntur,Headphones,Electronics,5,1500,Cash,Delivered
+1094,05-11-2026,Arjun,Vijayawada,Office Chair,Furniture,1,6500,Cash,Delivered
+1095,06-09-2026,Suresh,Hyderabad,Water Bottle,Accessories,2,350,UPI,Cancelled
+1096,27-07-2026,Kiran,Chennai,Water Bottle,Accessories,2,350,NetBanking,Delivered
+1097,11-06-2026,Priya,Vijayawada,Backpack,Accessories,,1200,Cash,Delivered
+1098,03-03-2026,Sneha,Chennai,Backpack,Accessories,1,1200,Cash,Delivered
+1099,03-02-2026,Suresh,Warangal,Pen Pack,Stationery,5,120,UPI,Delivered
+1100,21-05-2026,Ravi,Vijayawada,Backpack,Accessories,1,1200,UPI,Delivered
+1101,08-05-2026,Kiran,Warangal,Office Chair,Furniture,5,6500,Cash,Delivered
+1102,08-08-2026,Ravi,Chennai,Pen Pack,Stationery,4,120,Card,Delivered
+1103,30-07-2026,Lakshmi,Bengaluru,Laptop,Electronics,2,45000,Cash,Cancelled
+1104,09-10-2026,Anil,Guntur,Laptop,Electronics,4,45000,NetBanking,Delivered
+1105,02-06-2026,Kiran,Chennai,Notebook,Stationery,3,60,NetBanking,Delivered
+1106,05-09-2026,Arjun,Chennai,Notebook,Stationery,4,60,UPI,Delivered
+1107,08-02-2026,Sneha,Bengaluru,Office Chair,Furniture,4,6500,Card,Cancelled
+1108,19-08-2026,Suresh,Guntur,Pen Pack,Stationery,5,120,Card,Delivered
+1109,31-03-2026,Divya,Bengaluru,Headphones,Electronics,1,1500,Cash,Delivered
+1110,13-05-2026,Meena,Guntur,Pen Pack,Stationery,1,120,NetBanking,Delivered
+1111,26-09-2026,Sneha,Warangal,Backpack,Accessories,3,1200,Cash,Delivered
+1112,23-05-2026,Meena,VIJAYAWADA,Water Bottle,Accessories,2,350,Card,Delivered
+1113,08-05-2026,Suresh,Warangal,Notebook,Stationery,4,60,NetBanking,Delivered
+1114,07-03-2026,Ravi,Warangal,Laptop,Electronics,4,45000,NetBanking,Delivered
+1115,20-07-2026,Arjun,Warangal,Headphones,Electronics,4,1500,Card,Delivered
+1116,21-03-2026,Anil,Bengaluru,Desk,Furniture,1,8000,NetBanking,Delivered
+1117,01-01-2026,Anil,Guntur,Laptop,Electronics,5,45000,UPI,Delivered
+1118,17-11-2026,Kiran,Bengaluru,Office Chair,Furniture,4,6500,UPI,Delivered
+1119,03-06-2026,Arjun,Bengaluru,Headphones,Electronics,2,1500,NetBanking,Delivered
+1120,04-11-2026,Ravi,HYDERABAD,Desk,Furniture,5,8000,Cash,Cancelled
+1121,11-06-2026,Sneha,Warangal,Notebook,Stationery,5,60,Card,Returned
+1122,15-01-2026,Suresh,Chennai,Desk,Furniture,3,8000,UPI,Delivered
+1123,13-09-2026,Suresh,Hyderabad,Desk,Furniture,,8000,Card,Delivered
+1124,27-04-2026,Lakshmi,Hyderabad,Pen Pack,Stationery,3,120,NetBanking,Delivered
+1125,12-04-2026,Ravi,Vijayawada,Backpack,Accessories,5,1200,UPI,Delivered
+1126,13-04-2026,Kiran,Guntur,Water Bottle,Accessories,2,350,NetBanking,Delivered
+1127,01-06-2026,Priya,Bengaluru,Notebook,Stationery,4,60,Card,Delivered
+1128,02-08-2026,Ravi,Bengaluru,Water Bottle,Accessories,2,350,NetBanking,Delivered
+1129,13-01-2026,Meena,Guntur,Desk,Furniture,4,8000,UPI,Delivered
+1130,21-07-2026,Lakshmi,Chennai,Office Chair,Furniture,3,6500,UPI,Delivered
+1131,18-06-2026,Sneha,,Office Chair,Furniture,5,6500,NetBanking,Delivered
+1132,13-07-2026,Divya,Vijayawada,Notebook,Stationery,4,60,Card,Delivered
+1133,10-02-2026,Kiran,Hyderabad,Laptop,Electronics,3,45000,NetBanking,Delivered
+1134,14-07-2026,Divya,Vijayawada,Desk,Furniture,4,8000,UPI,Delivered
+1135,11-04-2026,Divya,Bengaluru,Water Bottle,Accessories,4,350,Card,Delivered
+1136,31-08-2026,Ravi,Chennai,Pen Pack,Stationery,4,120,Card,Delivered
+1137,12-07-2026,Ravi,Warangal,Laptop,Electronics,1,45000,UPI,Delivered
+1138,02-02-2026,Meena,Vijayawada,Desk,Furniture,,8000,Cash,Delivered
+1139,15-05-2026,Divya,Vijayawada,Laptop,Electronics,3,45000,UPI,Pending
+1140,13-01-2026,Sneha,Hyderabad,Headphones,Electronics,4,1500,NetBanking,Delivered
+1141,09-08-2026,Lakshmi,Guntur,Notebook,Stationery,4,60,Card,Delivered
+1142,19-03-2026,Meena,Guntur,Notebook,Stationery,3,60,Cash,Cancelled
+1143,02-11-2026,Priya,Bengaluru,Pen Pack,Stationery,2,120,NetBanking,Delivered
+1144,28-07-2026,Priya,Chennai,Desk,Furniture,1,8000,NetBanking,Returned
+1145,24-03-2026,Suresh,Hyderabad,Pen Pack,Stationery,1,120,Cash,Pending
+1146,17-04-2026,Priya,Warangal,Headphones,Electronics,4,1500,NetBanking,Delivered
+1147,10-03-2026,Suresh,Warangal,Desk,Furniture,5,8000,Card,Returned
+1148,31-05-2026,Kiran,Vijayawada,Headphones,Electronics,5,1500,Cash,Delivered
+1149,14-05-2026,Sneha,Warangal,Notebook,Stationery,2,60,Card,Delivered
+1150,20-03-2026,Kiran,Bengaluru,Desk,Furniture,2,8000,Cash,Delivered
+1151,09-05-2026,Sneha,Bengaluru,Backpack,Accessories,5,1200,Card,Delivered
+1152,19-01-2026,Priya,Hyderabad,Water Bottle,Accessories,4,350,Card,Cancelled
+1153,21-01-2026,Kiran,Guntur,Pen Pack,Stationery,1,120,UPI,Delivered
+1154,08-02-2026,Divya,Bengaluru,Desk,Furniture,2,8000,NetBanking,Pending
+1155,04-01-2026,Priya,Chennai,Notebook,Stationery,5,60,Cash,Delivered
+1156,08-07-2026,Divya,Guntur,Laptop,Electronics,1,45000,Card,Delivered
+1157,03-11-2026,Sneha,Hyderabad,Laptop,Electronics,3,45000,NetBanking,Delivered
+1158,14-11-2026,Kiran,Hyderabad,Office Chair,Furniture,2,6500,UPI,Cancelled
+1159,02-02-2026,Suresh,Hyderabad,Water Bottle,Accessories,4,350,Card,Returned
+1160,25-03-2026,Suresh,Chennai,Headphones,Electronics,3,1500,NetBanking,Delivered
+1161,02-08-2026,Ravi,,Notebook,Stationery,5,60,Cash,Delivered
+1162,10-01-2026,Divya,Chennai,Backpack,Accessories,2,1200,NetBanking,Delivered
+1163,04-01-2026,Suresh,Guntur,Desk,Furniture,4,8000,UPI,Delivered
+1164,23-10-2026,Divya,Warangal,Backpack,Accessories,2,1200,Card,Delivered
+1165,10-10-2026,Anil,Chennai,Laptop,Electronics,4,45000,UPI,Pending
+1166,16-09-2026,Anil,Guntur,Pen Pack,Stationery,3,120,Cash,Delivered
+1167,04-02-2026,Priya,Warangal,Office Chair,Furniture,4,6500,Card,Delivered
+1168,23-01-2026,Lakshmi,VIJAYAWADA,Office Chair,Furniture,1,6500,NetBanking,Delivered
+1169,24-11-2026,Sneha,Bengaluru,Office Chair,Furniture,4,6500,Card,Cancelled
+1170,17-10-2026,Sneha,Hyderabad,Office Chair,Furniture,4,6500,Card,Delivered
+1171,05-03-2026,Anil,Guntur,Pen Pack,Stationery,2,120,UPI,Returned
+1172,15-06-2026,Priya,Warangal,Laptop,Electronics,5,45000,NetBanking,Returned
+1173,29-11-2026,Suresh,Vijayawada,Notebook,Stationery,5,60,Card,Delivered
+1174,08-07-2026,Lakshmi,Bengaluru,Backpack,Accessories,4,1200,Card,Delivered
+1175,13-11-2026,Lakshmi,Warangal,Laptop,Electronics,2,45000,NetBanking,Pending
+1176,02-04-2026,Lakshmi,Warangal,Water Bottle,Accessories,1,350,UPI,Delivered
+1177,09-08-2026,Divya,Hyderabad,Pen Pack,Stationery,4,120,UPI,Delivered
+1178,12-02-2026,Divya,Chennai,Office Chair,Furniture,5,6500,UPI,Delivered
+1179,11-03-2026,Ravi,Hyderabad,Backpack,Accessories,5,1200,UPI,Delivered
+1180,09-09-2026,Kiran,Guntur,Office Chair,Furniture,2,6500,UPI,Delivered
+1181,23-03-2026,Divya,Bengaluru,Notebook,Stationery,3,60,NetBanking,Delivered
+1182,15-09-2026,Lakshmi,Guntur,Notebook,Stationery,5,60,Cash,Pending
+1183,13-06-2026,Divya,Hyderabad,Desk,Furniture,2,8000,Card,Delivered
+1184,22-11-2026,Kiran,Chennai,Office Chair,Furniture,,6500,NetBanking,Delivered
+1185,28-02-2026,Arjun,Hyderabad,Notebook,Stationery,3,60,NetBanking,Returned
+1186,10-05-2026,Arjun,,Headphones,Electronics,4,1500,Cash,Delivered
+1187,08-07-2026,Meena,Guntur,Backpack,Accessories,3,1200,Cash,Delivered
+1188,28-04-2026,Anil,Bengaluru,Water Bottle,Accessories,1,350,Cash,Returned
+1189,08-06-2026,Meena,Chennai,Notebook,Stationery,3,60,UPI,Delivered
+1190,18-03-2026,Kiran,BENGALURU,Desk,Furniture,4,8000,NetBanking,Returned
+1191,25-01-2026,Anil,WARANGAL,Pen Pack,Stationery,2,120,UPI,Delivered
+1192,02-01-2026,Meena,Vijayawada,Laptop,Electronics,3,45000,UPI,Returned
+1193,01-10-2026,Sneha,Warangal,Pen Pack,Stationery,5,120,Cash,Pending
+1194,15-04-2026,Divya,Bengaluru,Office Chair,Furniture,4,6500,Card,Delivered
+1195,05-05-2026,Anil,Warangal,Laptop,Electronics,1,45000,UPI,Delivered
+1196,25-07-2026,Kiran,Hyderabad,Notebook,Stationery,1,60,Cash,Pending
+1197,05-11-2026,Arjun,Chennai,Water Bottle,Accessories,4,350,Card,Delivered
+1198,23-01-2026,Ravi,Bengaluru,Laptop,Electronics,1,45000,NetBanking,Delivered
+1199,23-03-2026,Ravi,Hyderabad,Desk,Furniture,1,8000,Card,Delivered
+1200,13-04-2026,Arjun,Bengaluru,Backpack,Accessories,5,1200,NetBanking,Pending
+1116,21-03-2026,Anil,Bengaluru,Desk,Furniture,1,8000,NetBanking,Delivered
+1045,09-03-2026,Ravi,,Backpack,Accessories,3,1200,NetBanking,Pending
+1058,10-01-2026,Divya,Bengaluru,Pen Pack,Stationery,4,120,NetBanking,Delivered
+1027,06-02-2026,Sneha,Bengaluru,Laptop,Electronics,4,45000,Card,Delivered
+1067,29-05-2026,Lakshmi,Bengaluru,Desk,Furniture,2,8000,Cash,Delivered
